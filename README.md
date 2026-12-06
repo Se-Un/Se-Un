@@ -1,45 +1,47 @@
-<img src="./image/image.png" alt="theme">
+# Привет, я [Ким Се-Ун] 👋
 
-## About me: 
-* I'm currently learning programming
-* I write clean and understandable code
-* Know about my experiences [CV](https://spb.hh.ru/resume/a8076163ff0ce127950039ed1f5852746e4b6c)
-* Write to me on [Telegram](https://t.me/skim1994)
+Начинающий 1С-разработчик. Изучаю платформу «1С:Предприятие 8.3», встроенный язык, запросы, управляемые формы и основы конфигурирования.  
+Ищу первую работу или стажировку в команде 1С, где смогу расти на реальных задачах.
 
-## Languages and Tools
-<div id="images" align="center">
-  <img src="./image/html5-original.svg" alt="html" width="80" height="80">
-  <img src="./image/css3-original.svg" alt="css" width="80" height="80">
-  <img src="./image/javascript-original.svg" alt="js" width="80" height="80">
-  <img src="./image/react-original-wordmark.svg" alt="react" width="80" height="80">
-  <img src="./image/webpack-plain-wordmark.svg" alt="webpack" width="80" height="80">
-  <img src="./image/figma-original.svg" alt="figma" width="80" height="80">
-  <img src="./image/nodejs-plain-wordmark.svg" alt="node.js" width="80" height="80">
-  <img src="./image/express-original-wordmark.svg" alt="express" width="80" height="80">
-  <img src="./image/mongodb-plain-wordmark.svg" alt="mongoDB" width="80" height="80">
-  <img src="./image/postman-plain-wordmark.svg" alt="postman" width="80" height="80">
-  <img src="./image/git-plain-wordmark.svg" alt="git" width="80" height="80">
-</div>
+## 🧰 Что я уже изучаю и применяю
 
-## Statistics
-<div align="center">
+- Платформа: **1С:Предприятие 8.3**
+- Конфигурирование: справочники, документы, регистры, формы, обработки
+- Встроенный язык 1С, запросы, СКД — базовый уровень
+- Расширения конфигураций, внешние обработки и отчёты
+- Git и GitHub для ведения учебных проектов
+- Подготовка к экзамену **«1С:Профессионал по платформе 1С:Предприятие 8.3»**
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Se-Un&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Se-Un&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Se-Un&theme=github_dark)
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Se-Un&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Se-Un&theme=github_dark&utcOffset=8)
-![](https://www.codewars.com/users/Se-Un/badges/large)
+## 📚 Чему уделяю особое внимание
 
-</div>
+- правилам разработки в 1С и чтению чужого кода;
+- оптимизации запросов и работе с регистрами;
+- управляемым формам и клиент-серверному взаимодействию;
+- оформлению решений: README, скриншоты, инструкции запуска.
 
+## 📂 Учебные проекты
 
-<div id="contacts" align="center">
-  <h1>Contact me:</h1>
-  <a href="https://www.linkedin.com/in/se-un-kim-278542215/">
-    <img src="https://shields.io./badge/Linkedin-skyblue?style=for-the-badge&logo=linkedin&logoColor=white&color=blue" alt="linkedin">
-  </a>
-  <a href="https://t.me/skim1994">
-    <img src="https://shields.io./badge/Telegram-skyblue?style=for-the-badge&logo=Telegram&logoColor=white&color=blue" alt="telegram">
-  </a>
-</div>
+> Это не коммерческий опыт, а проекты для практики и демонстрации подхода к работе.
+
+| Проект | Что внутри |
+| :--- | :--- |
+| [Название проекта 1] | [Кратко: например, «Учебная конфигурация для учёта заявок: справочники, документы, регистры, отчёт СКД»] |
+| [Название проекта 2] | [Кратко: например, «Внешняя обработка для загрузки данных из CSV с проверками и логом ошибок»] |
+| [Название проекта 3] | [Кратко: например, «Решение задачи с экзамена 1С:Специалист: описание, код, скриншоты»] |
+
+В каждом репозитории есть README с описанием задачи, использованных механизмов платформы и инструкцией по запуску.
+
+## 🎯 Моя цель
+
+- получить первую коммерческую практику в 1С;
+- научиться работать с типовыми конфигурациями: [например, УТ 11 / БП 3 / ЗУП 3];
+- сдать экзамен «1С:Профессионал»;
+- вырасти до уверенного junior/middle 1С-разработчика.
+
+## 📫 Контакты
+
+- Telegram: [@semaks1949]
+- Email: [Skim1949@yandex.ru]
+- Max: [https://max.ru/u/f9LHodD0cOLCzJldvVyAa8T7vp25HJHBXoQytQYqBa3Dlb-k2Qq56KVFtfc]
+
+Буду рад обратной связи по учебным проектам и задачам для практики.
