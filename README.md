@@ -1,4 +1,4 @@
-# Привет, я [Ким Се-Ун] 👋
+# Привет, я Ким Се-Ун 👋
 
 Начинающий 1С-разработчик. Изучаю платформу «1С:Предприятие 8.3», встроенный язык, запросы, управляемые формы и основы конфигурирования.  
 Ищу первую работу или стажировку в команде 1С, где смогу расти на реальных задачах.
@@ -40,8 +40,8 @@
 
 ## 📫 Контакты
 
-- Telegram: [@semaks1949]
-- Email: [Skim1949@yandex.ru]
-- Max: [https://max.ru/u/f9LHodD0cOLCzJldvVyAa8T7vp25HJHBXoQytQYqBa3Dlb-k2Qq56KVFtfc]
+- Telegram: @semaks1949
+- Email: Skim1949@yandex.ru
+- Max: https://max.ru/u/f9LHodD0cOLCzJldvVyAa8T7vp25HJHBXoQytQYqBa3Dlb-k2Qq56KVFtfc
 
 Буду рад обратной связи по учебным проектам и задачам для практики.
